@@ -1,0 +1,17 @@
+server:
+  port: 8002
+
+spring:
+  application:
+    name: employee-management-system
+  main:
+    allow-circular-references: true
+
+logging:
+  level:
+    com.ems: DEBUG
+    org.springframework.security: INFO
+
+jwt:
+  secret: ems-jwt-secret-key-2024-employee-management-system
+  expiration: 86400000
